@@ -168,7 +168,7 @@ Therefore you can make a `PATCH` query such as: `/pages/blog/my-first-post`, pro
 ```
 When passing new `content` via a PATCH request, the existing page content will be *entirely overridden*.
 
-Existing `header` information will not changed, unless the corresponding key is explicitly set to `null`, such as "custom_field" in the example above. Setting a field to `null` will remove it entirely from the header.
+Existing `header` information will not changed, unless the corresponding key is explicitly set. In order to remove an existing field, you must set the field's value to `null`, such as "custom_field" in the example above.
 
 Setting `template` to a new value will rename the file to the newly specified `template`. 
 
