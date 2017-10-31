@@ -170,7 +170,7 @@ When passing new `content` via a PATCH request, the existing page content will b
 
 Existing `header` information will not changed, unless the corresponding key is explicitly set. In order to remove an existing field, you must set the field's value to `null`, such as "custom_field" in the example above.
 
-Setting `template` to a new value will rename the file to the newly specified `template`. 
+Setting `template` to a new value will rename the file to the newly specified `template`. If undefined, the template will not be changed.
 
 ### Response
 
