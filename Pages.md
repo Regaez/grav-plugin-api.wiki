@@ -1,5 +1,13 @@
 > **NOTE:** the following endpoints assume a **base url prefix** including the `route` plugin config variable, e.g. `https://your.grav.site/api/`. We do not specify the route as this is customisable per plugin install.
 
+## Content
+
+- [Get all pages](#get-all-pages)
+- [Get a single page](#get-a-single-page)
+- [Create new page](#create-new-page)
+- [Update a page](#update-a-page)
+- [Delete a page](#delete-a-page)
+
 ## Get all pages
 
 You can retrieve information about all pages via:
@@ -167,3 +175,17 @@ Setting `template` to a new value will rename the file to the newly specified `t
 ### Response
 
 If the `PATCH` is successful, the response shall be a `PageResource` object of the page just updated.
+
+## Delete a page
+
+You can delete an existing page with a `DELETE` request.
+
+**DELETE:** `/pages/{PAGE_ID}`
+
+where `PAGE_ID` is the `id` field returned by a `/pages` request, or quite simply, the `rawRoute` of a page.
+
+> **WARNING:** THIS WILL PERMANENTLY DELETE A PAGE. IT CANNOT BE UNDONE. It is recommended to instead `PATCH` a page and set `"published": false` in the page's `header` if you do not want the page active on your site.
+
+### Response
+
+If the deletion is successful, the API will respond with a `204` no-content status code.
