@@ -123,7 +123,7 @@ There are two further optional fields you may specify: `content` and `template`.
 
 > NOTE: You do not need to include an extension in the template value.
 
-If no `content` is given, then the page will simply be empty.
+The `content` should be a plain string, formatted using markdown. If no `content` is given, then the page will simply be empty.
 
 ```json
 {
@@ -132,7 +132,7 @@ If no `content` is given, then the page will simply be empty.
         "title": "A new post",
         "custom_field": "this is a custom header field"
     },
-    "template": "psot",
+    "template": "post",
     "content" : "This is some **markdown** content!"
 }
 ```
