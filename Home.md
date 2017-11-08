@@ -6,3 +6,9 @@ Here you can find documentation on all the endpoints provided by the API:
 
 - [Pages](https://github.com/Regaez/grav-plugin-api/wiki/Pages)
 - [Users](https://github.com/Regaez/grav-plugin-api/wiki/Users)
+
+## Plugin configuration
+
+The API plugin allows for substantial configuration, such as enabling/disabling endpoints and methods, toggling authentication, response filtering, etc.
+
+Please see the [Plugin Settings](https://github.com/Regaez/grav-plugin-api/wiki/Plugin-Settings) for specific information on how to configure these.
