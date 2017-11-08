@@ -15,4 +15,4 @@ Please see the [Plugin Settings](https://github.com/Regaez/grav-plugin-api/wiki/
 
 ## Authentication
 
-Some endpoints require authentication in order to be used. There is currently `basic` authentication provided. [See this page](https://github.com/Regaez/grav-plugin-api/wiki/Authentication) for information on how to provide valid authentication details to your API requests.
+Some endpoints require authentication in order to be used. There is currently a "basic" authentication method implemented. [See this page](https://github.com/Regaez/grav-plugin-api/wiki/Authentication) for information on how to provide valid authentication details to your API requests.
