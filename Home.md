@@ -1,11 +1,12 @@
 Welcome to the Grav API wiki!
 
-## Endpoints
+## Specification
 
-Here you can find documentation on all the endpoints provided by the API:
+Here you can find specification on all the endpoints provided by the API:
 
-- [Pages](https://github.com/Regaez/grav-plugin-api/wiki/Pages)
-- [Users](https://github.com/Regaez/grav-plugin-api/wiki/Users)
+- [OpenAPI v3.0.2 Specification](https://github.com/Regaez/grav-plugin-api/blob/master/docs/specification.yaml)
+
+You can also [view the specification in SwaggerUI](http://petstore.swagger.io/?url=https://raw.githubusercontent.com/Regaez/grav-plugin-api/master/docs/specification.yaml), which you may find easier to read than the specification file itself.
 
 ## Plugin configuration
 
