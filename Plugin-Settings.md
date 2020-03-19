@@ -1,1 +1,0 @@
-TODO: Explain plugin settings and configuration options
