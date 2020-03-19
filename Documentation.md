@@ -24,4 +24,4 @@ Please refer to the [docs/AUTHENTICATION.md](https://github.com/Regaez/grav-plug
 
 If you wish to contribute to the development of the API plugin, please consult the [docs/DEVELOPMENT.md](https://github.com/Regaez/grav-plugin-api/blob/master/docs/DEVELOPMENT.md) file to learn more about the development environment setup and procedures.
 
-You can consult the [project board](https://github.com/Regaez/grav-plugin-api/projects/1) to see which issues are prioritised for development.
+You can refer to the [project board](https://github.com/Regaez/grav-plugin-api/projects/1) to see which issues are prioritised for development.
