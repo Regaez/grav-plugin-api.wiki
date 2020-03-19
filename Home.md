@@ -1,3 +1,5 @@
+# Documentation
+
 > **NOTE:** To locate all documentation regarding the plugin, please refer to the [docs folder](https://github.com/Regaez/grav-plugin-api/tree/master/docs) which can be found in the code repository.
 
 ## Specification
